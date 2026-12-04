@@ -1,0 +1,56 @@
+{
+  "version": "1.0.1.147",
+  "commit": "de27142",
+  "built_at": "2026-12-04T19:24:38Z",
+  "notes": "",
+  "assets": {
+    "darwin-amd64": {
+      "name": "deskflow-monitor-darwin-amd64",
+      "sha256": "b01fe4b8f91f00117ffe5e3c88e7defd1ae8b69adbf99afe36c2a1473a8579cd"
+    },
+    "darwin-arm64": {
+      "name": "deskflow-monitor-darwin-arm64",
+      "sha256": "1d74bbe48a9c30f3be7b42147ccf9929d5e0dc8bea8bfa74db4076443c92502a"
+    },
+    "linux-amd64": {
+      "name": "deskflow-monitor-linux-amd64",
+      "sha256": "435f82f3b08b0c54081a8cf2bcaeb8a0391668fe78160fc336c3ed6e8a5b22b7"
+    },
+    "linux-arm64": {
+      "name": "deskflow-monitor-linux-arm64",
+      "sha256": "892ebb912f14d49278e8a7452368d817202a2bc94e89ce82b635a398ff84d39f"
+    },
+    "updater-darwin-amd64": {
+      "name": "check_updates-darwin-amd64",
+      "sha256": "dcae62c424181c143502c973c25591376ea135a8519c13703081c9f60b7a3136"
+    },
+    "updater-darwin-arm64": {
+      "name": "check_updates-darwin-arm64",
+      "sha256": "680d82038e0cced44acdb04f3bcbd64a8d378bcf581d33f1162695874609f54b"
+    },
+    "updater-linux-amd64": {
+      "name": "check_updates-linux-amd64",
+      "sha256": "df1ffcc9458c903a396c2d6caa176ed8e098c011a95d08f43941eb36177f1cd5"
+    },
+    "updater-linux-arm64": {
+      "name": "check_updates-linux-arm64",
+      "sha256": "1bee4ef87e76afccd9967200bd71d57d8d3c48ebd02610d7cc695010fb055dbe"
+    },
+    "updater-windows-amd64": {
+      "name": "check_updates-windows-amd64.exe",
+      "sha256": "d91515c489a006de9a376f0b3e24d88ab0bd700dafb1db9c8559fd6f0c7a6dac"
+    },
+    "updater-windows-arm64": {
+      "name": "check_updates-windows-arm64.exe",
+      "sha256": "8bcc47ca40be8ac52cfe407a0ecd6755ed3638e75ab1986ceede101c9a16495d"
+    },
+    "windows-amd64": {
+      "name": "deskflow-monitor-windows-amd64.exe",
+      "sha256": "4a867bc5e9801f559d48a7d5dddf28de92047f042a571dede825e91ebcb3c02e"
+    },
+    "windows-arm64": {
+      "name": "deskflow-monitor-windows-arm64.exe",
+      "sha256": "ba894413fd9da6052577f8761a832b17cc0e1cc376137647022a0b4e0ebad126"
+    }
+  }
+}
